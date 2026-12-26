@@ -2,7 +2,7 @@
 	"name": "audiobus-output-pajupilli",
 	"version": "0.1.0",
 	"description": "Pajupilli physical modelling instruments for AudioBus",
-	"license": "AGPL-3.0-or-later",
+	"license": "Apache-2.0",
 	"type": "module",
 	"main": "index.ts",
 	"types": "index.ts",
@@ -10,7 +10,7 @@
 		".": "./index.ts",
 		"./outputs/*": "./outputs/*.ts",
 		"./instruments/*": "./instruments/*",
-		"./license": "./instruments/bell-tree/LICENSE.txt",
+		"./license": "./LICENSE",
 		"./license-url": "./license-url.ts"
 	},
 	"files": [

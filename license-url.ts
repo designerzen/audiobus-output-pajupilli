@@ -1,2 +1,1 @@
-export const PAJUPILLI_LICENSE_URL = new URL("./instruments/bell-tree/LICENSE.txt", import.meta.url)
-	.href
+export const PAJUPILLI_LICENSE_URL = new URL("./LICENSE", import.meta.url).href
